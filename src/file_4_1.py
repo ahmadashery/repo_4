@@ -8,3 +8,13 @@ commit_1_file_1_line_7: 1302
 commit_1_file_1_line_8: 1ec8
 commit_1_file_1_line_9: 20d8
 commit_1_file_1_line_10: 4d48
+commit_2_file_1_line_1: 5111
+commit_2_file_1_line_2: 09ee
+commit_2_file_1_line_3: 0dac
+commit_2_file_1_line_4: 1ec2
+commit_2_file_1_line_5: 399c
+commit_2_file_1_line_6: 196c
+commit_2_file_1_line_7: 1790
+commit_2_file_1_line_8: 781e
+commit_2_file_1_line_9: 5859
+commit_2_file_1_line_10: 7828
